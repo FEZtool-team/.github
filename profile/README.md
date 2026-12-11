@@ -1,8 +1,8 @@
 
 <p align="center">
   <picture>
-    <source srcset="https://github.com/user-attachments/assets/f993166f-e401-4c86-b422-67bec36bf762" media="(prefers-color-scheme: dark)">
-    <img src="https://github.com/user-attachments/assets/dd65e3f9-2fb4-4a45-bdbf-19d9f8e793c6" alt="FEZtool Logo" width="150">
+    <source srcset="assets/logo-light.svg" media="(prefers-color-scheme: dark)">
+    <img src="assets/logo-dark.svg" alt="FEZtool logo" width="150">
   </picture>
 </p>
  
